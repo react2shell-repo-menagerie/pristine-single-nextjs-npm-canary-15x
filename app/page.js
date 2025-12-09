@@ -1,7 +1,7 @@
 export default function Home() {
   return (
     <main style={{ padding: '2rem' }}>
-      <h1>CVE-2025-66478 Test Application (15.x Canary)</h1>
+      <h1>CVE-2025-66478 Test Application (15.x Canary) (Npm)</h1>
       <p>This is a test application for verifying the React2Shell vulnerability using Next.js 15.x canary/pre-release versions.</p>
 
       <div style={{ marginTop: '2rem' }}>
